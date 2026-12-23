@@ -1,0 +1,47 @@
+PLC-Based Speedometer Simulation Using Ladder Logic
+
+Project Overview
+
+This is my first PLC programming project, created using PLC Fiddle.
+
+The project simulates a basic speed control system using ladder logic. It demonstrates how a PLC can control a simulated vehicle speed based on a desired speed (Setpoint).
+
+Features
+
+On/Off: Turns the speed control system on or off.
+
+Rate: Displays the current simulated speed.
+
+SP (Setpoint): Defines the desired speed.
+
+Incr: Increases the desired speed by 1 mph.
+
+Coast: Gradually decreases the current speed.
+
+Timer: Controls the interval between speed changes.
+
+PLC Concepts Learned
+
+Normally Open (NO) and Normally Closed (NC) contacts.
+
+Boolean and numerical variables.
+
+Setpoint and current value.
+
+Timers.
+
+Basic ladder logic.
+
+Conditional control and button state detection.
+
+Tools Used
+
+PLC Fiddle
+
+Ladder Logic
+
+Learning Objective
+
+To understand how PLCs use programmed logic, timers and inputs to control a simulated process.
+
+Note: This is an educational simulation and not a real vehicle speed control system.
