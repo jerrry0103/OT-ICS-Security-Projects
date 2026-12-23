@@ -1,47 +1,80 @@
-PLC-Based Speedometer Simulation Using Ladder Logic
+#  PLC-Based Speedometer Simulation Using Ladder Logic
 
-Project Overview
+##  Project Overview
 
-This is my first PLC programming project, created using PLC Fiddle.
+This is my **first hands-on PLC programming project**, developed using **PLC Fiddle**.
 
-The project simulates a basic speed control system using ladder logic. It demonstrates how a PLC can control a simulated vehicle speed based on a desired speed (Setpoint).
+The project demonstrates a simulated speed control system built with **Ladder Logic**, where the current speed changes based on a user-defined **Setpoint (SP)**.
 
-Features
+The objective is to understand how a PLC processes input conditions, executes control logic, and updates outputs to simulate a basic speed control process.
 
-On/Off: Turns the speed control system on or off.
+---
 
-Rate: Displays the current simulated speed.
+## ⚙️ Project Features
 
-SP (Setpoint): Defines the desired speed.
+| Feature | Description |
+|---|---|
+| **ON/OFF** | Starts or stops the simulated speed control system. |
+| **Rate** | Represents the current simulated speed in mph. |
+| **SP (Setpoint)** | Defines the desired speed. |
+| **INCR** | Increases the desired speed by **1 mph** per press. |
+| **COAST** | Gradually decreases the current speed. |
+| **Timer** | Controls the interval between speed changes. |
 
-Incr: Increases the desired speed by 1 mph.
+---
 
-Coast: Gradually decreases the current speed.
+##  PLC Concepts Applied
 
-Timer: Controls the interval between speed changes.
+Through this project, I practised the following fundamental PLC concepts:
 
-PLC Concepts Learned
+- **Normally Open (NO) and Normally Closed (NC) Contacts**
+- **Boolean and Numerical Variables**
+- **Setpoint (SP) and Current Value (Rate)**
+- **Timer-Based Control**
+- **Conditional Logic**
+- **Button State Detection**
+- **Basic Ladder Logic Programming**
 
-Normally Open (NO) and Normally Closed (NC) contacts.
+---
 
-Boolean and numerical variables.
+##  Tools & Technologies
 
-Setpoint and current value.
+- **PLC Fiddle** – PLC programming and simulation platform.
+- **Ladder Logic** – Used to develop the control sequence.
 
-Timers.
+---
 
-Basic ladder logic.
+##  Learning Objectives
 
-Conditional control and button state detection.
+The main objective of this project was to gain practical experience with:
 
-Tools Used
+1. Understanding how PLCs execute ladder logic.
+2. Working with digital inputs and numerical values.
+3. Using timers to control process behaviour.
+4. Implementing basic speed adjustment logic.
+5. Understanding how automated control systems respond to changing inputs.
 
-PLC Fiddle
+---
 
-Ladder Logic
+##  Industrial Relevance
 
-Learning Objective
+Although this project is a speedometer simulation, similar control principles can be found in industrial applications such as:
 
-To understand how PLCs use programmed logic, timers and inputs to control a simulated process.
+- Conveyor belt speed control.
+- Motor speed regulation.
+- Industrial fan control.
+- Pump speed control.
 
-Note: This is an educational simulation and not a real vehicle speed control system.
+These applications may use PLCs together with motor drives and appropriate feedback systems.
+
+---
+
+##  Disclaimer
+
+**This project is intended for educational purposes only.** It is a software-based simulation developed in PLC Fiddle and is not connected to a real vehicle, motor, or industrial machine.
+
+---
+
+**Project Status:** Completed – Beginner PLC Simulation
+
+**My Learning Journey:** Starting with PLC Programming and exploring Industrial Automation and OT Security.
